@@ -1,0 +1,13 @@
+# Ignore files by extension
+*.pth
+*.env
+*.csv
+*.exe
+*.onnx
+*.npy
+*.pyc
+
+# Ignore a specific folder
+standalone_GUI/assets/
+standalone_GUI/build/
+standalone_GUI/dist/
