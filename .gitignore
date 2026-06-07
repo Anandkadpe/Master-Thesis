@@ -5,9 +5,13 @@
 *.exe
 *.onnx
 *.npy
-*.pyc
+*.pkg
 
 # Ignore a specific folder
 standalone_GUI/assets/
 standalone_GUI/build/
 standalone_GUI/dist/
+
+# Python cache
+__pycache__/
+*.pyc
