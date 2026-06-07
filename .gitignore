@@ -11,6 +11,7 @@
 standalone_GUI/assets/
 standalone_GUI/build/
 standalone_GUI/dist/
+kink_Points_detector/
 
 # Python cache
 __pycache__/
